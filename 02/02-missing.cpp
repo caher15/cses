@@ -4,20 +4,19 @@ using namespace std;
 
 using ll = long long;
 
+
+//solution B: sum of Gauss
 void solve(){
-		int n;
+		long long n, sum = 0;
 		cin >> n;
-		vector<bool> vis(n  +1, false);
-		for(int i = 0; i < n -1; i++){
-			int y;
-			cin >> y;
-			vis[y] = true;
-			}
-		for(int j = 1; j <= n; j++){
-			if(!vis[j]){
-				cout << j << "\n";
-				}
-			}
+		for(int i = 0; i < n - 1; i++){
+			int x;
+			cin >> x;
+			sum += x;
+		}
+		long long ans =  n * (n+1) / 2 - sum;
+		cout << "ans\n";
+		
 	}
 	
 	
